@@ -12,3 +12,6 @@ venv/
 
 # Local Claude Code settings
 .claude/
+
+# Private project guide (not for GitHub)
+docs/Client_Ops_Agents_Guide.pdf
