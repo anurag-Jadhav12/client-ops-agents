@@ -1,0 +1,49 @@
+{
+  "summary": "Review of the recurring problems at Parlina. Expired test links happened again this week (about 300 candidates) because of a new cause: big batches sent late in the evening get a wrong expiry date. Kenji will have a fix live by 2026-12-18. About 600 results have not reached Parlina's ATS since about 1 December because of sync timeouts. Recruiters now enter scores by hand because they no longer trust the sync. Sandrine (HR Director) said candidates are lost to other employers when links fail, and that Parlina's 2027 budget is set in January.",
+  "decisions": [
+    "Kenji will fix the batch link expiry problem, with the fix live by 2026-12-18.",
+    "TalentBridge will re-send the roughly 600 missing results to Parlina's ATS, and Parlina will share its ATS logs.",
+    "Omar will send Sandrine and Julien a weekly report every Friday covering candidate complaints, link issues and sync status, starting 2026-12-18.",
+    "Link validity will be extended from 5 to 7 days (a setting change that Kenji agreed to)."
+  ],
+  "action_items": [
+    {
+      "task": "Fix the batch link expiry problem (links created with the wrong expiry date when big batches are sent late in the evening) and put the fix live",
+      "owner": "Kenji Mori",
+      "due_date": "2026-12-18"
+    },
+    {
+      "task": "Re-send all roughly 600 results that did not reach Parlina's ATS",
+      "owner": "Kenji Mori",
+      "due_date": "2026-12-14"
+    },
+    {
+      "task": "Send Parlina's ATS-side logs to Kenji",
+      "owner": "Karim Benali",
+      "due_date": "2026-12-14"
+    },
+    {
+      "task": "Send a weekly report every Friday (candidate complaints, link issues, sync status) to Sandrine Bodet and Julien Ferrand, starting with the first report",
+      "owner": "Omar Haddad",
+      "due_date": "2026-12-18"
+    },
+    {
+      "task": "Change the link validity setting from 5 to 7 days",
+      "owner": "Kenji Mori",
+      "due_date": null
+    }
+  ],
+  "sentiment": "negative",
+  "risks": [
+    "Parlina's 2027 budget is set in January, and Sandrine needs these numbers to explain the issues to the director, so renewal or spend could be affected.",
+    "The expired links problem has come back after the earlier fix on 1 December, with a new cause and about 300 candidates affected this week.",
+    "Candidates who cannot open the test go to other call centres, so Parlina is losing candidates directly.",
+    "Recruiters no longer trust the ATS sync and enter scores by hand. About 600 results have been missing since about 1 December.",
+    "The HR Director has joined the call, which raises the level of attention on the account.",
+    "The link fix is not due until 2026-12-18, so another recurrence before then is possible."
+  ],
+  "client": "Parlina Contact",
+  "call_date": "2026-12-11",
+  "transcript": "parlina_2026-12-11_review.txt",
+  "followup_email_draft": "Subject: Next steps from today's Parlina issue review\n\nHi Julien,\n\nThank you for your time today, and please pass my thanks to Sandrine and Karim as well.\n\nHere are the next steps we agreed:\n\n- Kenji: re-send the roughly 600 missing results to your ATS by 2026-12-14.\n- Karim: send the ATS-side logs to Kenji by 2026-12-14.\n- Kenji: fix the batch link expiry problem and have it live by 2026-12-18.\n- Kenji: extend link validity from 5 to 7 days (no date set yet).\n- Omar: send you and Sandrine a weekly report every Friday covering candidate complaints, link issues and sync status. The first one goes out on 2026-12-18.\n\nLet me know if I missed anything.\n\nBest regards,\nOmar Haddad\nCustomer Success Manager, TalentBridge"
+}

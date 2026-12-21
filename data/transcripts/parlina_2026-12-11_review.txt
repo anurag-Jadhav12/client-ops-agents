@@ -1,0 +1,51 @@
+Call: Parlina Contact – Issue review
+Date: 2026-12-11
+Attendees: Omar Haddad (TalentBridge, Customer Success Manager), Kenji Mori (TalentBridge, Support Engineer), Julien Ferrand (Parlina, Talent Acquisition Manager), Sandrine Bodet (Parlina, HR Director), Karim Benali (Parlina, HRIS/IT)
+
+Omar: Hi everyone. Sandrine, thank you for joining, it's good to meet you.
+
+Sandrine: Hello. My English is okay, so please not too fast.
+
+Omar: Of course. Kenji, do you want to start with the links?
+
+Kenji: Sure. In November we found the first cause of the expired links. It was a time zone problem, and we fixed it on December 1st. But Julien told us it happened again this week.
+
+Julien: Yes. Tuesday, Wednesday. Many calls again.
+
+Kenji: I've looked at it. This is a different cause. When you send big batches late in the evening, some links are created with the wrong expiry date. I'm working on the fix and it'll be live by Friday the 18th.
+
+Julien: The 18th. Okay.
+
+Sandrine: How many candidates?
+
+Kenji: About three hundred this week.
+
+Sandrine: Three hundred. D'accord.
+
+Omar: Then the ATS. Karim, you saw the errors?
+
+Karim: Yes. Since about December 1st, around six hundred results did not arrive in our ATS. The log says timeout.
+
+Kenji: Right, I saw that. Your ATS was responding slowly, so our sync gave up. I'll re-send all six hundred results by Monday the 14th. Can you send me your side of the logs too, Karim?
+
+Karim: Yes, I'll send them by Monday too.
+
+Julien: The problem is that the recruiters type the scores by hand now. They don't trust the sync anymore.
+
+Omar: I understand. Sandrine, I'd like to send you and Julien a short weekly report every Friday: candidate complaints, link issues, sync status. Starting this Friday, the 18th.
+
+Sandrine: Yes. That is useful. In January we have our budget for 2027. I need to explain these numbers to the director.
+
+Omar: Of course.
+
+Sandrine: And the candidates... for us, a candidate who can't open the test, he goes to another call centre. They don't wait.
+
+Omar: Understood. That's why we're treating this as the priority.
+
+Julien: Can we also make the links valid seven days, not five? I asked in an email.
+
+Kenji: Yes, that's a setting. It's on my list.
+
+Omar: Okay. So: Kenji fixes the batch link problem by the 18th, Karim sends the ATS logs by Monday, and I send the first weekly report on the 18th.
+
+Sandrine: Okay. Thank you.

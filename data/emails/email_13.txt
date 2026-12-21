@@ -1,0 +1,12 @@
+From: Julien Ferrand <j.ferrand@parlina.example>
+To: support@talentbridge.example
+Date: 2026-12-09
+Subject: Liens expirés - encore
+
+Bonjour,
+
+Plusieurs candidats nous appellent car leur lien de test a expiré avant même de l'ouvrir. Ça fait 3 fois ce mois-ci.
+Pouvez-vous rallonger la durée des liens à 7 jours ? Et nous dire pourquoi ça arrive ?
+
+Merci
+Julien

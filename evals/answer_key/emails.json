@@ -1,0 +1,206 @@
+{
+  "email_01.txt": {
+    "client": "Maison Davrel",
+    "category": "other",
+    "risk_flag": false
+  },
+  "email_02.txt": {
+    "client": "Maison Davrel",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 1
+  },
+  "email_03.txt": {
+    "client": "Maison Davrel",
+    "category": "request",
+    "risk_flag": false
+  },
+  "email_04.txt": {
+    "client": "Maison Davrel",
+    "category": "request",
+    "risk_flag": true
+  },
+  "email_05.txt": {
+    "client": "Maison Davrel",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": false,
+    "faq_question": null
+  },
+  "email_06.txt": {
+    "client": "Maison Davrel",
+    "category": "urgent",
+    "risk_flag": true,
+    "also_acceptable_categories": [
+      "bug"
+    ]
+  },
+  "email_07.txt": {
+    "client": "Maison Davrel",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 4
+  },
+  "email_08.txt": {
+    "client": "Maison Davrel",
+    "category": "urgent",
+    "risk_flag": false
+  },
+  "email_09.txt": {
+    "client": "Parlina Contact",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 10
+  },
+  "email_10.txt": {
+    "client": "Parlina Contact",
+    "category": "request",
+    "risk_flag": false,
+    "also_acceptable_categories": [
+      "bug"
+    ]
+  },
+  "email_11.txt": {
+    "client": "Parlina Contact",
+    "category": "bug",
+    "risk_flag": true,
+    "also_acceptable_categories": [
+      "urgent"
+    ]
+  },
+  "email_12.txt": {
+    "client": "Parlina Contact",
+    "category": "urgent",
+    "risk_flag": false,
+    "also_acceptable_categories": [
+      "bug"
+    ]
+  },
+  "email_13.txt": {
+    "client": "Parlina Contact",
+    "category": "bug",
+    "risk_flag": true,
+    "also_acceptable_categories": [
+      "urgent",
+      "request"
+    ]
+  },
+  "email_14.txt": {
+    "client": "Parlina Contact",
+    "category": "request",
+    "risk_flag": true
+  },
+  "email_15.txt": {
+    "client": "Parlina Contact",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": false,
+    "faq_question": null
+  },
+  "email_16.txt": {
+    "client": "Parlina Contact",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 2,
+    "also_acceptable_categories": [
+      "bug"
+    ]
+  },
+  "email_17.txt": {
+    "client": "Quillmont Partners",
+    "category": "other",
+    "risk_flag": false
+  },
+  "email_18.txt": {
+    "client": "Quillmont Partners",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": false,
+    "faq_question": null
+  },
+  "email_19.txt": {
+    "client": "Quillmont Partners",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 9
+  },
+  "email_20.txt": {
+    "client": "Quillmont Partners",
+    "category": "request",
+    "risk_flag": false
+  },
+  "email_21.txt": {
+    "client": "Quillmont Partners",
+    "category": "bug",
+    "risk_flag": false,
+    "also_acceptable_categories": [
+      "other",
+      "urgent"
+    ]
+  },
+  "email_22.txt": {
+    "client": "Quillmont Partners",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": false,
+    "faq_question": null,
+    "also_acceptable_categories": [
+      "request"
+    ]
+  },
+  "email_23.txt": {
+    "client": "Fernway Stores",
+    "category": "request",
+    "risk_flag": false
+  },
+  "email_24.txt": {
+    "client": "Fernway Stores",
+    "category": "other",
+    "risk_flag": false
+  },
+  "email_25.txt": {
+    "client": "Fernway Stores",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 8
+  },
+  "email_26.txt": {
+    "client": "Fernway Stores",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 11
+  },
+  "email_27.txt": {
+    "client": "Halvery Pharma",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 13
+  },
+  "email_28.txt": {
+    "client": "Halvery Pharma",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": false,
+    "faq_question": null
+  },
+  "email_29.txt": {
+    "client": "Halvery Pharma",
+    "category": "question",
+    "risk_flag": false,
+    "faq_covered": true,
+    "faq_question": 14
+  },
+  "email_30.txt": {
+    "client": "Halvery Pharma",
+    "category": "other",
+    "risk_flag": false
+  }
+}

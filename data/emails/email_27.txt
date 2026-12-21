@@ -1,0 +1,12 @@
+From: Peter Vance <peter.vance@halvery.example>
+To: support@talentbridge.example
+Date: 2026-11-09
+Subject: Data storage and retention
+
+Hello,
+
+For our compliance file: where is candidate data stored, and how long is it kept by default?
+
+Kind regards,
+Peter Vance
+HRIS & IT, Halvery Pharma

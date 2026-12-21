@@ -1,0 +1,12 @@
+From: Ruth Calder <ruth.calder@fernway.example>
+To: omar.haddad@talentbridge.example
+Date: 2026-11-05
+Subject: new intro text
+
+Hi Omar,
+
+Here's the new text for the candidate page:
+"Join the Fernway team! This short test takes about 10 minutes. Good luck!"
+
+Can you swap it in? Thanks!
+Ruth

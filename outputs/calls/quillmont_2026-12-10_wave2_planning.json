@@ -1,0 +1,37 @@
+{
+  "summary": "Sara, Owen and Hannah planned Quillmont's wave 2: 240 interns and 60 consulting candidates, with a launch planned for January 12. Quillmont wants to add a case study exercise for the consulting track only. TalentBridge needs the content by December 19 to keep the launch date, and Owen will confirm the date by Friday. Sara will fix the reminder emails that went to spam in wave 1. Three new recruiters will join the Wednesday webinar, and Sara will run a wave 2 session in early January.",
+  "decisions": [
+    "Add a case study exercise to wave 2 for the consulting track only, not for the tech interns.",
+    "Keep the January 12 launch, provided the case study content arrives by December 19.",
+    "The three new Quillmont recruiters will join TalentBridge's Wednesday webinar.",
+    "TalentBridge will hold a wave 2 session for all Quillmont recruiters in early January."
+  ],
+  "action_items": [
+    {
+      "task": "Confirm the date by which Quillmont can deliver the case study content",
+      "owner": "Owen Pryce",
+      "due_date": "2026-12-11"
+    },
+    {
+      "task": "Investigate the sender settings behind the reminder emails going to spam and send Quillmont a fix",
+      "owner": "Sara Lindqvist",
+      "due_date": "2026-12-16"
+    },
+    {
+      "task": "Run a wave 2 training session for all Quillmont recruiters",
+      "owner": "Sara Lindqvist",
+      "due_date": null
+    }
+  ],
+  "sentiment": "neutral",
+  "risks": [
+    "Case study content may arrive after December 19, because the partners writing it are slow, which would put the January 12 launch at risk.",
+    "A new assessment was requested late, so the scope of wave 2 has changed.",
+    "Reminder emails went to spam in wave 1. If this is not fixed, wave 2 completion rates could suffer.",
+    "Three new recruiters have never used the platform, so there is an onboarding gap before launch."
+  ],
+  "client": "Quillmont Partners",
+  "call_date": "2026-12-10",
+  "transcript": "quillmont_2026-12-10_wave2_planning.txt",
+  "followup_email_draft": "Subject: Quillmont wave 2 planning: next steps\n\nHi Owen,\n\nThanks for your time today. Here is what we agreed:\n\n- Owen: confirm the date Quillmont can deliver the case study content, by Friday, December 11.\n- Sara: investigate the sender settings behind the wave 1 reminder emails going to spam and send you a fix, by December 16.\n- Sara: run a wave 2 session for all Quillmont recruiters in early January (date to be set).\n- Quillmont's three new recruiters: join our Wednesday webinar.\n\nTo keep the January 12 launch, we need the case study content by December 19. The case study will be for the consulting track only.\n\nBest,\nSara Lindqvist\nImplementation Manager, TalentBridge"
+}

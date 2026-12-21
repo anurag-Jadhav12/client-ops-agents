@@ -1,0 +1,47 @@
+{
+  "summary": "Three weeks after go-live in France, Italy and the UK, the client is broadly happy: recruiters like the platform and candidates complete the tests. The main issue is that the beige on the candidate page doesn't match Maison Davrel's brand colour, and Tomás will fix it once he has the brand guide. Matteo also raised that the Italian reminder email sounds too formal, but Claire will handle that with him offline. The team agreed to target 18 January for the Japan and UAE launch. Claire will send the new logo files and the translations, and Ellie will send a launch plan.",
+  "decisions": [
+    "Fix the beige on the candidate page using the hex codes from Maison Davrel's brand guide (page 12).",
+    "Target 18 January 2027 for the Japan and UAE launch.",
+    "Copy Bérénice (Maison Davrel HR Director) on the launch plan.",
+    "Discuss the Italian reminder email wording offline rather than on this call."
+  ],
+  "action_items": [
+    {
+      "task": "Forward the brand guide (with the exact hex codes, page 12) to Tomás",
+      "owner": "Claire Vautrin",
+      "due_date": null
+    },
+    {
+      "task": "Fix the beige colour on the candidate page once the brand guide is received",
+      "owner": "Tomás Reyes",
+      "due_date": "2026-10-30"
+    },
+    {
+      "task": "Send the new logo files, once approved by Legal",
+      "owner": "Claire Vautrin",
+      "due_date": "2026-11-06"
+    },
+    {
+      "task": "Send the Japanese and Arabic translations of candidate emails and custom page text (via their agency)",
+      "owner": "Claire Vautrin",
+      "due_date": "2026-11-20"
+    },
+    {
+      "task": "Send the full launch plan for Japan and UAE, copying Bérénice",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-11-04"
+    }
+  ],
+  "sentiment": "positive",
+  "risks": [
+    "The candidate page colour doesn't match the brand, and the client's brand team noticed immediately. Brand consistency is very important to this client, so it must be fixed on time.",
+    "The Italian reminder email wording is still unresolved and candidates find it formal or strange.",
+    "The January 18 Japan and UAE launch depends on the client's translation agency and on the logo files, which still need Legal approval.",
+    "Bérénice (HR Director) is closely involved in anything candidates see, so she may add scrutiny or feedback on the launch plan."
+  ],
+  "client": "Maison Davrel",
+  "call_date": "2026-10-28",
+  "transcript": "davrel_2026-10-28_post_golive.txt",
+  "followup_email_draft": "Subject: Follow-up from our Maison Davrel review\n\nHi Claire,\n\nThank you for your time today. It was great to hear the feedback from you and Matteo.\n\nHere are the agreed next steps:\n\n- Claire: forward the brand guide (hex codes on page 12) to Tomás.\n- Tomás: fix the beige on the candidate page by 30 October, once he has the brand guide.\n- Ellie: send the Japan and UAE launch plan, copying Bérénice, by 4 November.\n- Claire: send the new logo files, once approved by Legal, by 6 November.\n- Claire: send the Japanese and Arabic translations of the candidate emails and custom page text by 20 November.\n\nWe are targeting 18 January 2027 for the Japan and UAE launch. You will also pick up the Italian reminder email wording with Matteo offline.\n\nBest regards,\nEllie Brennan\nCustomer Success Manager, TalentBridge"
+}

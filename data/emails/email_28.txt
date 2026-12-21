@@ -1,0 +1,11 @@
+From: Peter Vance <peter.vance@halvery.example>
+To: support@talentbridge.example
+Date: 2026-12-01
+Subject: Security certifications
+
+Hello,
+
+Before we add IT roles, our compliance team would like to know which independent security certifications TalentBridge holds. Could you let me know?
+
+Kind regards,
+Peter Vance

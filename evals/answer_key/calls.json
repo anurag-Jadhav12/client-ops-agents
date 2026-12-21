@@ -1,0 +1,250 @@
+{
+  "davrel_2026-10-28_post_golive.txt": {
+    "sentiment": "neutral",
+    "action_items": [
+      {
+        "task": "Correct candidate page beige to the brand hex codes",
+        "owner": "Tomás Reyes",
+        "due_date": "2026-10-30"
+      },
+      {
+        "task": "Send new logo files",
+        "owner": "Claire Vautrin",
+        "due_date": "2026-11-06"
+      },
+      {
+        "task": "Send launch plan for Japan and UAE (copy Bérénice)",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-11-04"
+      },
+      {
+        "task": "Send Japanese and Arabic translations",
+        "owner": "Claire Vautrin",
+        "due_date": "2026-11-20"
+      },
+      {
+        "task": "Re-send brand guide with hex codes",
+        "owner": "Claire Vautrin",
+        "due_date": null
+      },
+      {
+        "task": "Review Italian reminder wording with Matteo",
+        "owner": "Claire Vautrin",
+        "due_date": null,
+        "optional": true
+      }
+    ]
+  },
+  "davrel_2026-11-25_translations.txt": {
+    "sentiment": "negative",
+    "action_items": [
+      {
+        "task": "Fix English sentence in Italian invitation and check other Italian templates",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-11-27"
+      },
+      {
+        "task": "Send list of all candidate-facing texts per language to Bérénice for sign-off",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-12-02"
+      },
+      {
+        "task": "Send remaining Japanese and all Arabic translations",
+        "owner": "Claire Vautrin",
+        "due_date": "2026-12-05"
+      }
+    ]
+  },
+  "davrel_2026-12-16_escalation.txt": {
+    "sentiment": "negative",
+    "action_items": [
+      {
+        "task": "Put new primary logo live on candidate page",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-12-17"
+      },
+      {
+        "task": "Send written summary of Italian invitation incident and changes",
+        "owner": "Graham Whitlock",
+        "due_date": "2026-12-18"
+      },
+      {
+        "task": "Send updated launch plan with UAE moved to February",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-12-19"
+      },
+      {
+        "task": "Confirm Tokyo recruiters are ready for January 18 go-live",
+        "owner": "Claire Vautrin",
+        "due_date": "2026-12-22"
+      }
+    ]
+  },
+  "parlina_2026-11-10_volume.txt": {
+    "sentiment": "neutral",
+    "action_items": [
+      {
+        "task": "Send ~20 example candidate emails with expired links",
+        "owner": "Julien Ferrand",
+        "due_date": "2026-11-11"
+      },
+      {
+        "task": "Investigate early link expiry (and ATS sync delays) and report back",
+        "owner": "Kenji Mori",
+        "due_date": "2026-11-17"
+      },
+      {
+        "task": "Send Spanish reminder email draft to Lucía",
+        "owner": "Omar Haddad",
+        "due_date": "2026-11-13"
+      },
+      {
+        "task": "Review Spanish reminder email",
+        "owner": "Lucía Paredes",
+        "due_date": "2026-11-18"
+      },
+      {
+        "task": "Check contract tier and answer whether extra December volume is a problem",
+        "owner": "Omar Haddad",
+        "due_date": null
+      }
+    ]
+  },
+  "parlina_2026-12-11_review.txt": {
+    "sentiment": "negative",
+    "action_items": [
+      {
+        "task": "Fix link expiry problem for late-evening batch sends",
+        "owner": "Kenji Mori",
+        "due_date": "2026-12-18"
+      },
+      {
+        "task": "Re-send the ~600 missing results to Parlina's ATS",
+        "owner": "Kenji Mori",
+        "due_date": "2026-12-14"
+      },
+      {
+        "task": "Send Parlina-side ATS logs",
+        "owner": "Karim Benali",
+        "due_date": "2026-12-14"
+      },
+      {
+        "task": "Send first weekly report (complaints, link issues, sync status)",
+        "owner": "Omar Haddad",
+        "due_date": "2026-12-18"
+      },
+      {
+        "task": "Change link validity from 5 to 7 days",
+        "owner": "Kenji Mori",
+        "due_date": null,
+        "optional": true
+      }
+    ]
+  },
+  "quillmont_2026-10-20_wave1_review.txt": {
+    "sentiment": "positive",
+    "action_items": [
+      {
+        "task": "Send wave 1 results report by role and university",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-10-23"
+      },
+      {
+        "task": "Send wave 2 project plan including 'next steps' email",
+        "owner": "Sara Lindqvist",
+        "due_date": "2026-10-27"
+      },
+      {
+        "task": "Confirm wave 2 roles and candidate numbers",
+        "owner": "Owen Pryce",
+        "due_date": "2026-11-06"
+      }
+    ]
+  },
+  "quillmont_2026-12-10_wave2_planning.txt": {
+    "sentiment": "neutral",
+    "action_items": [
+      {
+        "task": "Confirm whether case study content can be ready by December 19",
+        "owner": "Owen Pryce",
+        "due_date": "2026-12-11"
+      },
+      {
+        "task": "Fix reminder emails going to spam (sender settings)",
+        "owner": "Sara Lindqvist",
+        "due_date": "2026-12-16"
+      },
+      {
+        "task": "Run wave 2 training session for recruiters",
+        "owner": "Sara Lindqvist",
+        "due_date": null,
+        "optional": true
+      }
+    ]
+  },
+  "fernway_2026-11-04_checkin.txt": {
+    "sentiment": "positive",
+    "action_items": [
+      {
+        "task": "Send shorter intro text for candidate page",
+        "owner": "Ruth Calder",
+        "due_date": "2026-11-05"
+      },
+      {
+        "task": "Put new intro text live",
+        "owner": "Omar Haddad",
+        "due_date": "2026-11-09"
+      },
+      {
+        "task": "Send completion rates export by region",
+        "owner": "Omar Haddad",
+        "due_date": "2026-11-06"
+      },
+      {
+        "task": "Send training invite for 6 new seasonal recruiters",
+        "owner": "Omar Haddad",
+        "due_date": "2026-11-11"
+      }
+    ]
+  },
+  "fernway_2026-12-08_quick_sync.txt": {
+    "sentiment": "positive",
+    "action_items": [
+      {
+        "task": "Send the two situational test questions to remove",
+        "owner": "Ruth Calder",
+        "due_date": "2026-12-11"
+      },
+      {
+        "task": "Confirm PO number will appear on January invoice",
+        "owner": "Omar Haddad",
+        "due_date": "2026-12-10"
+      }
+    ]
+  },
+  "halvery_2026-12-03_hypercare.txt": {
+    "sentiment": "positive",
+    "action_items": [
+      {
+        "task": "Send data retention settings documentation",
+        "owner": "Tomás Reyes",
+        "due_date": "2026-12-07"
+      },
+      {
+        "task": "Confirm data retention period with legal",
+        "owner": "Peter Vance",
+        "due_date": "2026-12-14"
+      },
+      {
+        "task": "Send November audit log export",
+        "owner": "Ellie Brennan",
+        "due_date": "2026-12-08"
+      },
+      {
+        "task": "Send IT role assessment questions",
+        "owner": "Ingrid Solberg",
+        "due_date": "2027-01-15"
+      }
+    ]
+  }
+}

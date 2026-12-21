@@ -1,0 +1,13 @@
+From: Bérénice Lacombe <berenice.lacombe@maisondavrel.example>
+To: ellie.brennan@talentbridge.example
+Date: 2026-12-04
+Subject: Texte page candidat
+
+Bonjour Ellie,
+
+Le texte d'accueil de la page candidat en français ne correspond pas à notre charte. Merci de remplacer « Bienvenue sur votre évaluation » par « Bienvenue chez Maison Davrel ».
+
+C'est la deuxième fois que je le signale.
+
+Bérénice Lacombe
+Directrice des Ressources Humaines

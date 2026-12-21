@@ -1,0 +1,34 @@
+{
+  "summary": "Wave 1 graduate hiring review with Quillmont: 1,200 candidates invited and 84% completed all three tests. The client was pleased with shortlist quality and the smoother recruiter workflow. The one issue was slow candidate feedback, with waits of up to three weeks, which Quillmont says is on their side. For wave 2 (interns and consulting track, launching 2026-01-12), TalentBridge will add an automatic 'next steps' email. Deliverables and dates were agreed.",
+  "decisions": [
+    "Set up an automatic 'thank you, here's what happens next' email with expected dates for wave 2 to address slow candidate feedback.",
+    "Wave 2 will cover interns and the consulting track, launching on January 12th, 2027, using the same three tests as wave 1."
+  ],
+  "action_items": [
+    {
+      "task": "Send the full wave 1 results report, broken down by role and by university",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-10-23"
+    },
+    {
+      "task": "Send the full wave 2 project plan, including the 'next steps' email",
+      "owner": "Sara Lindqvist",
+      "due_date": "2026-10-27"
+    },
+    {
+      "task": "Confirm the exact roles and number of candidates for wave 2 with the partners and send them to TalentBridge",
+      "owner": "Owen Pryce",
+      "due_date": "2026-11-06"
+    }
+  ],
+  "sentiment": "positive",
+  "risks": [
+    "Margaret's remark 'For now' about keeping the same three tests suggests the test set may change for wave 2, which could affect scope or timeline.",
+    "Slow candidate feedback (up to three weeks) hurt the candidate experience, and it needs fixing before wave 2.",
+    "Wave 2 roles and candidate numbers are not yet confirmed, so the January 12th launch could be affected if confirmation slips."
+  ],
+  "client": "Quillmont Partners",
+  "call_date": "2026-10-20",
+  "transcript": "quillmont_2026-10-20_wave1_review.txt",
+  "followup_email_draft": "Subject: Quillmont wave 1 review - next steps\n\nHi Owen,\n\nThank you for your time today. It was great to hear how pleased you are with the wave 1 shortlists.\n\nHere are the next steps we agreed:\n\n- Ellie: send the full wave 1 results report, broken down by role and university, by October 23.\n- Sara: send the wave 2 project plan, including the automatic \"next steps\" email for candidates, by October 27.\n- Owen: confirm the exact roles and candidate numbers for wave 2 with the partners and send them to us by November 6.\n\nPlease let us know if I've missed anything.\n\nBest regards,\nEllie Brennan\nCustomer Success Manager, TalentBridge\n\n---\nNote for sender (not part of the email): The analysis gives the wave 2 launch date as 2026-01-12 in the summary but January 12th, 2027 in the decisions. I left the date out of the email. Please confirm which is correct before adding it."
+}

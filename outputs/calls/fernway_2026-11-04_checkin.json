@@ -1,0 +1,36 @@
+{
+  "summary": "Fernway is hiring around 2,000 seasonal staff and is very happy with the platform. Time to hire dropped from 9 days to 4, and candidates describe the short test as fun. The only feedback was that the candidate page intro text is too long for mobile users. Omar agreed to update the intro text, set up training for six new recruiters, and send a regional completion-rate export for the board pack.",
+  "decisions": [
+    "Shorten the intro text on the candidate page, using a shorter version supplied by Ruth.",
+    "Run a roughly 45-minute training session for Fernway's six new seasonal recruiters.",
+    "Provide Fernway with a completion-rate export by region for their board pack."
+  ],
+  "action_items": [
+    {
+      "task": "Write a shorter version of the candidate page intro text and send it to Omar",
+      "owner": "Ruth Calder",
+      "due_date": "2026-11-05"
+    },
+    {
+      "task": "Update the candidate page intro text with the shorter version and put it live",
+      "owner": "Omar Haddad",
+      "due_date": "2026-11-09"
+    },
+    {
+      "task": "Send Ruth an export of completion rates by region",
+      "owner": "Omar Haddad",
+      "due_date": "2026-11-06"
+    },
+    {
+      "task": "Set up a roughly 45-minute training session for the six new seasonal recruiters and send the invite",
+      "owner": "Omar Haddad",
+      "due_date": "2026-11-11"
+    }
+  ],
+  "sentiment": "positive",
+  "risks": [],
+  "client": "Fernway Stores",
+  "call_date": "2026-11-04",
+  "transcript": "fernway_2026-11-04_checkin.txt",
+  "followup_email_draft": "Subject: Thanks for today's call and next steps\n\nHi Ruth,\n\nThank you for your time today. It's great to hear time to hire has dropped from 9 days to 4.\n\nHere are the agreed next steps:\n\n- Ruth: send me the shorter candidate page intro text by Nov 5.\n- Omar: send you the completion-rate export by region by Nov 6.\n- Omar: put the updated intro text live by Nov 9.\n- Omar: set up a roughly 45-minute training session for your six new seasonal recruiters and send the invite by Nov 11.\n\nLet me know if I've missed anything.\n\nBest,\nOmar Haddad\nCustomer Success Manager, TalentBridge"
+}

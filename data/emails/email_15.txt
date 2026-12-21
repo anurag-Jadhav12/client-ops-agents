@@ -1,0 +1,11 @@
+From: Julien Ferrand <j.ferrand@parlina.example>
+To: support@talentbridge.example
+Date: 2026-12-10
+Subject: API pour les invitations
+
+Bonjour,
+
+Est-ce que vous avez une API pour envoyer les invitations directement depuis notre outil ? Ça nous ferait gagner beaucoup de temps avec les volumes actuels.
+
+Merci,
+Julien

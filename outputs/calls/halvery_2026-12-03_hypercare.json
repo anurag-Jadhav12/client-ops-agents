@@ -1,0 +1,41 @@
+{
+  "summary": "Post go-live and handover call with Halvery Pharma, one month after the clinical roles launch. About 300 candidates have been assessed, hiring managers report better shortlists, and there have been no data issues. Peter needs retention documentation and an audit log export for compliance. Halvery plans to launch IT roles in February, and Tomás hands over to Ellie as Customer Success Manager.",
+  "decisions": [
+    "Halvery will launch assessments for IT roles (developers, data engineers) in February 2027.",
+    "Tomás will set up the IT roles project, as his last project with Halvery, after which Ellie takes over as the main contact.",
+    "Halvery's legal team will set the data retention period (currently the 12-month default, configurable between 6 and 36 months)."
+  ],
+  "action_items": [
+    {
+      "task": "Send Peter Vance the documentation on the data retention settings",
+      "owner": "Tomás Reyes",
+      "due_date": "2026-12-07"
+    },
+    {
+      "task": "Confirm the data retention period with legal and inform TalentBridge",
+      "owner": "Peter Vance",
+      "due_date": "2026-12-14"
+    },
+    {
+      "task": "Send Peter Vance the audit log export (who accessed candidate data) for November",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-12-08"
+    },
+    {
+      "task": "Send the IT roles assessment questions to TalentBridge",
+      "owner": "Ingrid Solberg",
+      "due_date": "2027-01-15"
+    },
+    {
+      "task": "Set up the IT roles assessment project for a February launch",
+      "owner": "Tomás Reyes",
+      "due_date": null
+    }
+  ],
+  "sentiment": "positive",
+  "risks": [],
+  "client": "Halvery Pharma",
+  "call_date": "2026-12-03",
+  "transcript": "halvery_2026-12-03_hypercare.txt",
+  "followup_email_draft": "Subject: Follow-up: Halvery post go-live and handover\n\nHi Ingrid,\n\nThank you for your time today, and for the encouraging feedback on the clinical roles launch.\n\nHere are the next steps we agreed:\n\n- Tomás: send Peter the data retention documentation by 7 December.\n- Ellie: send Peter the November audit log export by 8 December.\n- Peter: confirm the retention period with your legal team and let us know by 14 December.\n- Ingrid: send the IT roles assessment questions by 15 January.\n- Tomás: set up the IT roles assessment project for a February launch.\n\nOnce the IT roles project is set up, Ellie will take over as your main contact.\n\nBest regards,\nTomás Reyes\nImplementation Manager, TalentBridge"
+}

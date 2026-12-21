@@ -1,0 +1,45 @@
+Call: Fernway Stores – Holiday hiring check-in
+Date: 2026-11-04
+Attendees: Omar Haddad (TalentBridge, Customer Success Manager), Ruth Calder (Fernway, Talent Acquisition Manager), Tessa Monk (Fernway, Recruiter)
+
+Omar: Hi Ruth, hi Tessa! How's holiday hiring going?
+
+Ruth: Mad, but in a good way. We're hiring about two thousand seasonal staff across all stores.
+
+Tessa: I did eighty interviews last week. Eighty.
+
+Omar: Wow. And how's the platform holding up?
+
+Ruth: Honestly, great. Our time to hire went from nine days to four. The store managers are actually happy with us for once.
+
+Omar: That's brilliant to hear.
+
+Ruth: A few small things. The intro text on the candidate page is too long. People are applying on their phones on the bus. They don't read three paragraphs.
+
+Omar: Totally agree. Send me a shorter version and I'll update it.
+
+Ruth: I'll write it tonight and send it tomorrow.
+
+Omar: Great, then I'll have it live by Monday the 9th.
+
+Tessa: Also, we have six new seasonal recruiters starting next week. Can someone show them the basics?
+
+Omar: Yes. I'll set up a training session for them and send the invite by the 11th. It's about forty-five minutes.
+
+Tessa: Perfect.
+
+Ruth: And one more thing. My boss wants completion rates by region for the board pack. Can you pull that?
+
+Omar: Sure. I'll send you an export by region by Friday the 6th.
+
+Ruth: Amazing.
+
+Tessa: Oh, and candidates love that the test is short. Two people actually said "that was fun". Never heard that before.
+
+Omar: Ha! I'll tell the product team.
+
+Ruth: That's it from us. Short and sweet.
+
+Omar: Love it. So: Ruth sends the new intro text tomorrow, I put it live by the 9th, I send the regional export by the 6th, and I send the training invite by the 11th.
+
+Ruth: Perfect. Thanks Omar.

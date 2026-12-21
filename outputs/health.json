@@ -1,0 +1,162 @@
+{
+  "Maison Davrel": {
+    "status": "red",
+    "reasons": [
+      {
+        "reason": "Repeated TalentBridge errors and missed promises are hitting candidates and have worn down the HR Director's patience.",
+        "evidence": "30 Milan candidates received English invitations on Friday 11 Dec because the Italian template was switched off (call 16 Dec, Claire's email 14 Dec), after an earlier untranslated Italian invitation reported by Bérénice on the 25 Nov call. On 14 Dec Claire wrote that the Italian fix was promised 'last week'. On 4 Dec Bérénice wrote 'C'est la deuxième fois que je le signale' about the French welcome text."
+      },
+      {
+        "reason": "The new logo, sent on 2 Dec, is still not live after more than two weeks, and a preview Bérénice wanted has not been confirmed.",
+        "evidence": "Claire's emails of 2 Dec ('put them live asap but send me a preview') and 14 Dec ('logo on the candidate page is still the old one'). The 16 Dec call confirms it is still not live. Brand consistency is a stated priority for this client."
+      },
+      {
+        "reason": "The client is reviewing all partners in March and the Japan launch is at risk, with the HR Director now demanding same-day answers and escalating to her Asia director.",
+        "evidence": "On the 16 Dec call Bérénice said Maison Davrel reviews all partners in March and wants a good feeling going into it. On 17 Dec she wrote 'I need to know today if 18 January is still realistic for Tokyo' because she must inform her Asia director the next morning. The UAE launch has already slipped to February, and the Japan launch still depends on Japanese texts that are overdue (due 1 Dec, owner Claire)."
+      }
+    ],
+    "next_step": "Reply to Bérénice today (the 17 Dec email is already four days old at the report date, so call her if possible) with an honest go/no-go on 18 January for Tokyo, covering what is still needed and the dates. In the same message, give a firm date for the logo going live with a preview, and confirm the Italian template fix and an audit of all language templates. Then ask Graham Whitlock to join a short recovery plan ahead of the March review.",
+    "client": {
+      "name": "Maison Davrel",
+      "plan": "Enterprise",
+      "go_live_date": "2026-10-05",
+      "main_contact": "Claire Vautrin",
+      "implementation_manager": "Tomás Reyes",
+      "customer_success_manager": "Ellie Brennan"
+    },
+    "counts": {
+      "calls": 3,
+      "emails": 8,
+      "risk_emails": 2,
+      "overdue": 2
+    }
+  },
+  "Parlina Contact": {
+    "status": "red",
+    "reasons": [
+      {
+        "reason": "Expired test links keep recurring and Parlina is losing candidates, despite an earlier fix.",
+        "evidence": "On the 2026-12-11 call, about 300 candidates were hit again this week from a new cause (late-evening batches get a wrong expiry date). Julien's 2026-12-09 email said it had happened 3 times that month. His 2026-11-23 'Any update?' email shows the issue was already open then, and Sandrine said candidates go to other employers when links fail."
+      },
+      {
+        "reason": "The ATS sync is failing and recruiters no longer trust it, so they enter scores by hand.",
+        "evidence": "About 600 results have been missing since about 1 December because of sync timeouts (call on 2026-12-11). Karim Benali (IT) reported ~200 missing results on 2026-12-02 and asked for a quick look. The issue was first raised on the 2026-11-10 call as results arriving up to two days late."
+      },
+      {
+        "reason": "The HR Director is now involved and the 2027 budget and supplier review are coming, while TalentBridge has missed commitments.",
+        "evidence": "Sandrine Bodet emailed on 2026-12-14 asking for 4 weeks of complaint numbers before Thursday for the '2027 supplier review', and said on the call that the budget is set in January. Overdue tasks: Kenji's 7-day link validity change (due 2026-12-16, agreed on the call), Omar's Q4 business review (due 2026-12-15), and the Spanish reminder email promised on 2026-11-10 that Lucía chased on 2026-11-16."
+      }
+    ],
+    "next_step": "Omar should send Sandrine the complaint numbers she asked for (the Thursday deadline may already have passed) and set up a call with her and Julien. He should confirm with Kenji that the 7-day link change and the 2026-12-18 batch fix are live, and that the ~600 results have been re-sent. He should also check that the first Friday report went out on 2026-12-18, and agree a date for the Spanish template and the overdue Q4 review. He should ask for a senior TalentBridge sponsor to join the call.",
+    "client": {
+      "name": "Parlina Contact",
+      "plan": "Professional",
+      "go_live_date": "2026-09-01",
+      "main_contact": "Julien Ferrand",
+      "implementation_manager": "Sara Lindqvist",
+      "customer_success_manager": "Omar Haddad"
+    },
+    "counts": {
+      "calls": 2,
+      "emails": 8,
+      "risk_emails": 4,
+      "overdue": 3
+    }
+  },
+  "Quillmont Partners": {
+    "status": "amber",
+    "reasons": [
+      {
+        "reason": "The case study content needed to hold the January 12 launch is overdue, and the client now says it will arrive only in early January.",
+        "evidence": "Overdue task 'Send case study content for wave 2' (owner Owen Pryce) was due 2026-12-19. On 2026-12-18 Owen emailed: 'Partners still finalising the case study, realistically early January. Does that still work for the 12th?' The 2026-12-10 call made the December 19 deadline a condition of keeping the launch date."
+      },
+      {
+        "reason": "Wave 2 scope keeps growing late, adding pressure on a date that is already at risk.",
+        "evidence": "On 2026-12-10 the client added a case study for the consulting track. On 2026-12-14 Margaret Ashby asked to add a video interview as well and asked 'Can we still launch on the 12th?' The 2026-10-20 call had already flagged her 'For now' remark about the test set possibly changing."
+      },
+      {
+        "reason": "The wave 1 spam issue with reminder emails is still unresolved and the client is chasing for an answer just before wave 2 invites go out.",
+        "evidence": "Sara committed to fixing it on the 2026-12-10 call. On 2026-12-15 Hannah Cole emailed 'any update on the reminder emails going to spam?... I don't want the same problem'. No reply is in the data. Three new recruiters also still need onboarding (Hannah's 2026-12-03 email)."
+      }
+    ],
+    "next_step": "Ellie should this week hold a call with Owen and Margaret to agree a firm decision on the January 12 launch: either keep the date with the case study only (video interview moved to a later phase) or move the launch to a realistic new date. She should also make sure Sara replies to Hannah with a confirmed fix and timeline for the spam issue.",
+    "client": {
+      "name": "Quillmont Partners",
+      "plan": "Professional",
+      "go_live_date": "2026-10-15",
+      "main_contact": "Owen Pryce",
+      "implementation_manager": "Sara Lindqvist",
+      "customer_success_manager": "Ellie Brennan"
+    },
+    "counts": {
+      "calls": 2,
+      "emails": 6,
+      "risk_emails": 1,
+      "overdue": 1
+    }
+  },
+  "Fernway Stores": {
+    "status": "green",
+    "reasons": [
+      {
+        "reason": "Fernway is getting clear value and is happy with the platform.",
+        "evidence": "On the 2026-11-04 call, time to hire dropped from 9 days to 4 during the seasonal hiring of about 2,000 staff. On 2026-12-08, Ruth said the board liked the regional export and the recruiter training got good feedback. Ruth also thanked Omar by email on 2026-11-14."
+      },
+      {
+        "reason": "The client is engaged and has agreed to talk about renewal in January.",
+        "evidence": "Both calls (2026-11-04 and 2026-12-08) were positive with no risks logged, and the 2026-12-08 call ended with agreement to discuss the renewal in January."
+      },
+      {
+        "reason": "The open items are small and routine, but need closing before January.",
+        "evidence": "Ruth emailed support on 2026-12-09 asking where to add the PO number, needed from the January invoice, and no reply is in the data. The 'Review mobile test length' task (owner: Ruth) was due 2026-12-18 and is overdue, and the two questions to remove are still unconfirmed. Tessa Monk's 2026-11-20 export question has no visible reply."
+      }
+    ],
+    "next_step": "Omar should this week confirm the PO number is set up on Fernway's account before the January invoice and reply to Ruth's 2026-12-09 email. He should also nudge Ruth to confirm which two situational-test questions to remove, check that Tessa Monk got her export answer, and start preparing renewal talking points using the time-to-hire results (9 to 4 days).",
+    "client": {
+      "name": "Fernway Stores",
+      "plan": "Professional",
+      "go_live_date": "2026-07-20",
+      "main_contact": "Ruth Calder",
+      "implementation_manager": "Tomás Reyes",
+      "customer_success_manager": "Omar Haddad"
+    },
+    "counts": {
+      "calls": 2,
+      "emails": 4,
+      "risk_emails": 0,
+      "overdue": 1
+    }
+  },
+  "Halvery Pharma": {
+    "status": "green",
+    "reasons": [
+      {
+        "reason": "The client is clearly satisfied and the go-live and handover went smoothly.",
+        "evidence": "Ingrid Solberg's 2026-12-17 email thanks Ellie for 'a smooth go-live and handover' and confirms IT questions will arrive in January as planned."
+      },
+      {
+        "reason": "The launch is delivering results and the client is expanding with TalentBridge.",
+        "evidence": "The 2026-12-03 call (positive sentiment) reported about 300 candidates assessed, better shortlists from hiring managers, no data issues, and a plan to launch IT roles (developers, data engineers) in February 2027."
+      },
+      {
+        "reason": "The client's questions are routine compliance and accessibility queries, with no complaints, escalations or overdue tasks.",
+        "evidence": "Peter Vance asked about data retention (2026-11-09) and security certifications (2026-12-01); Ingrid asked about extra time for a dyslexic candidate (2026-12-10). All emails are risk_flag false, there are no risks logged on the call, and overdue_tasks is empty."
+      }
+    ],
+    "next_step": "Make sure Peter Vance's compliance requests are fully closed before the February IT launch. Confirm he has received the retention documentation, the audit log export and the security certification details promised on the 2026-12-03 call. Also confirm Ingrid got an answer on extra time for the dyslexic candidate, and use the January IT questions to kick off the project with Ellie as the main contact.",
+    "client": {
+      "name": "Halvery Pharma",
+      "plan": "Enterprise",
+      "go_live_date": "2026-11-02",
+      "main_contact": "Ingrid Solberg",
+      "implementation_manager": "Tomás Reyes",
+      "customer_success_manager": "Ellie Brennan"
+    },
+    "counts": {
+      "calls": 1,
+      "emails": 4,
+      "risk_emails": 0,
+      "overdue": 0
+    }
+  }
+}

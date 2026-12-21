@@ -1,0 +1,43 @@
+Call: Halvery Pharma – Post go-live and handover
+Date: 2026-12-03
+Attendees: Tomás Reyes (TalentBridge, Implementation Manager), Ellie Brennan (TalentBridge, Customer Success Manager), Ingrid Solberg (Halvery, Talent Acquisition Manager), Peter Vance (Halvery, HRIS & IT)
+
+Tomás: Hi Ingrid, hi Peter. This is my last official call before I hand you over to Ellie.
+
+Ingrid: We'll miss you, Tomás!
+
+Tomás: I'll still be around. So, one month since go-live for clinical roles. How's it going?
+
+Ingrid: Very well. We've assessed about three hundred candidates for clinical research roles. The hiring managers say the shortlists are much better.
+
+Peter: And no data issues, which is what I care about.
+
+Ellie: Hi both, great to meet you properly. Peter, I know compliance is important for you. Anything you need from us?
+
+Peter: Two things. First, our legal team wants to set the data retention period. Right now it's the default, twelve months I think?
+
+Tomás: Yes, twelve months by default. You can choose between six and thirty-six. I'll send you the documentation on the retention settings by Monday the 7th, so legal can read exactly how it works.
+
+Peter: Good. Then I'll confirm the period with legal and let you know by the 14th.
+
+Tomás: Perfect.
+
+Peter: Second, for our internal audit, I need an export of the audit log, who accessed candidate data, for November.
+
+Ellie: I can do that. I'll send it to you by Tuesday the 8th.
+
+Peter: Thank you.
+
+Ingrid: And then the next step for us is IT roles. Developers, data engineers. We want to launch in February.
+
+Tomás: That'll be my last project with you, actually. I'll set it up. We just need your questions.
+
+Ingrid: The IT hiring managers are writing them. With the holidays... I'll send them by January 15th.
+
+Tomás: That works for a February launch.
+
+Ellie: Sounds like a great plan.
+
+Ingrid: It's been really smooth, honestly. Thank you, Tomás.
+
+Tomás: Thank you. So: I send the retention documentation by the 7th, Peter confirms the retention period by the 14th, Ellie sends the audit log export by the 8th, and Ingrid sends the IT questions by January 15th.

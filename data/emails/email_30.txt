@@ -1,0 +1,11 @@
+From: Ingrid Solberg <ingrid.solberg@halvery.example>
+To: ellie.brennan@talentbridge.example
+Date: 2026-12-17
+Subject: Happy holidays
+
+Hi Ellie,
+
+Just a quick note to say thank you for a smooth go-live and handover. We'll send the IT questions in January as planned.
+
+Happy holidays!
+Ingrid

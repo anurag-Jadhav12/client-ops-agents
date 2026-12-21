@@ -1,0 +1,22 @@
+{
+  "Maison Davrel": {
+    "status": "red",
+    "why": "Repeated brand and translation mistakes (English line in Italian, 30 Italian invites sent in English, old logo still live); HR director repeats complaints and mentions March partner review; UAE launch moved; client also slow with translations; 2 overdue tasks."
+  },
+  "Parlina Contact": {
+    "status": "red",
+    "why": "Expired test links keep coming back, ~600 results missing from ATS, recruiters re-typing scores, many candidate complaints and follow-ups; HR director preparing 2027 supplier review; 3 overdue tasks."
+  },
+  "Quillmont Partners": {
+    "status": "amber",
+    "why": "Wave 1 went well, but wave 2 scope keeps changing late (case study, then video interview), case study content late, Jan 12 launch at risk, slow replies; 1 overdue task."
+  },
+  "Fernway Stores": {
+    "status": "green",
+    "why": "Time to hire 9 -> 4 days, happy recruiters and board, expects easy renewal; only small requests (shorter test, PO number); 1 minor overdue task."
+  },
+  "Halvery Pharma": {
+    "status": "green",
+    "why": "Smooth go-live and handover, better shortlists, planning IT roles; only routine compliance questions."
+  }
+}

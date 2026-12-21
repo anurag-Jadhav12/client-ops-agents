@@ -1,0 +1,26 @@
+{
+  "summary": "Quick sync with Ruth Calder at Fernway after the holiday peak. Most stores are now fully staffed. The board liked the regional numbers export, and the new recruiters' training got good feedback. Ruth raised two small items: the situational test is a bit long on mobile, so she wants to remove two questions, and finance needs the PO number on invoices from January. Both clients are happy and agreed to discuss the renewal in January.",
+  "decisions": [
+    "Remove two questions from the situational test to shorten it on mobile (Ruth to confirm which ones).",
+    "Add Fernway's purchase order number to invoices starting from the January invoice.",
+    "Discuss the renewal in January."
+  ],
+  "action_items": [
+    {
+      "task": "Check with Tessa which questions are skipped most and send the two questions to remove from the situational test to Omar",
+      "owner": "Ruth Calder",
+      "due_date": "2026-12-11"
+    },
+    {
+      "task": "Ask the billing team to make sure the PO number is on the January invoice and confirm to Ruth",
+      "owner": "Omar Haddad",
+      "due_date": "2026-12-10"
+    }
+  ],
+  "sentiment": "positive",
+  "risks": [],
+  "client": "Fernway Stores",
+  "call_date": "2026-12-08",
+  "transcript": "fernway_2026-12-08_quick_sync.txt",
+  "followup_email_draft": "Subject: Thanks for the sync and next steps\n\nHi Ruth,\n\nThank you for your time today. It's great to hear most stores are fully staffed after the peak.\n\nHere's what we agreed:\n\n- Ruth: Check with Tessa which questions are skipped most and send me the two to remove from the situational test, by Dec 11.\n- Omar: Ask our billing team to put your PO number on the January invoice and confirm to you, by Dec 10.\n\nWe'll also pick up the renewal conversation in January.\n\nBest regards,\nOmar Haddad\nCustomer Success Manager, TalentBridge"
+}

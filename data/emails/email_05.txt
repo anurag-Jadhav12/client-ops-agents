@@ -1,0 +1,12 @@
+From: Yusuf Arslan <yusuf.arslan@maisondavrel.example>
+To: support@talentbridge.example
+Date: 2026-12-08
+Subject: Different design per country?
+
+Hi,
+
+Our Tokyo team is asking if we can have a different candidate page design for Japan (other header image, different layout) than for Europe. Is that possible on our account?
+
+Regards,
+Yusuf Arslan
+HRIS, Maison Davrel

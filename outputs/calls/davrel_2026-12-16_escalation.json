@@ -1,0 +1,43 @@
+{
+  "summary": "Status review with Maison Davrel, with Graham Whitlock joining. Thirty candidates in Milan received an English invitation because the Italian template was accidentally switched off; it is now fixed. The logo uploaded on the 2nd is still not live, and the black \"Primary\" version was confirmed. The UAE launch moves to February because the Arabic translations are missing, while Japan stays on January 18th. Bérénice said Maison Davrel reviews all its partners in March and wants a good feeling going into it.",
+  "decisions": [
+    "The UAE launch is moved to February because the Arabic translations have not arrived.",
+    "The Japan launch stays on January 18th, subject to the remaining Japanese texts arriving this week and the Tokyo recruiters confirming they are ready.",
+    "The black logo version marked \"Primary\" will be used as the main logo."
+  ],
+  "action_items": [
+    {
+      "task": "Put the Maison Davrel logo (black \"Primary\" version) live on the platform",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-12-17"
+    },
+    {
+      "task": "Send Bérénice a written summary of the Italian invitation incident and the changes made to prevent it happening again",
+      "owner": "Graham Whitlock",
+      "due_date": "2026-12-18"
+    },
+    {
+      "task": "Send the updated launch plan with the UAE moved to February (stated as 'Friday the 19th', but the 19th is a Saturday)",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-12-19"
+    },
+    {
+      "task": "Check with the Tokyo recruiters that they are ready for the January 18th Japan launch and confirm to Ellie",
+      "owner": "Claire Vautrin",
+      "due_date": "2026-12-22"
+    }
+  ],
+  "sentiment": "negative",
+  "risks": [
+    "Maison Davrel will review all its partners in March, and TalentBridge is under pressure to leave a good impression before then.",
+    "Thirty senior-role candidates in Milan received an English invitation, which damages the candidate experience the client treats as its brand.",
+    "The logo files sent on the 2nd are still not live, so this is another missed expectation.",
+    "The UAE launch is delayed to February, and Bérénice accepted it reluctantly.",
+    "The Japan launch on January 18th depends on the remaining Japanese texts arriving this week and on the Tokyo recruiters being ready.",
+    "The translation agency has repeatedly missed its deadlines for the Arabic translations."
+  ],
+  "client": "Maison Davrel",
+  "call_date": "2026-12-16",
+  "transcript": "davrel_2026-12-16_escalation.txt",
+  "followup_email_draft": "Subject: Next steps from our status review\n\nHi Bérénice,\n\nThank you for your time today, and apologies again for the Milan invitation mix-up.\n\nHere is what we agreed:\n\n1. Ellie: put the black \"Primary\" logo live on the platform by 17 December.\n2. Graham: send you a written summary of the Italian invitation incident and the changes made to prevent a repeat by 18 December.\n3. Ellie: send the updated launch plan, with the UAE moved to February, by 19 December.\n4. Claire: check that the Tokyo recruiters are ready for the 18 January Japan launch and confirm to Ellie by 22 December.\n\nThe Japan date holds as long as the remaining Japanese texts arrive this week.\n\nBest regards,\nEllie Brennan\nCustomer Success Manager, TalentBridge\n\n---\nNote for Ellie: the call notes said \"Friday the 19th\", but 19 December is a Saturday. I wrote \"by 19 December\" so the deadline is safe either way. You may want to confirm the exact day with Bérénice."
+}

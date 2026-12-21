@@ -1,0 +1,13 @@
+From: Karim Benali <k.benali@parlina.example>
+To: support@talentbridge.example
+Date: 2026-12-02
+Subject: Erreurs de synchro ATS
+
+Bonjour,
+
+Depuis lundi, environ 200 résultats ne sont pas arrivés dans notre ATS. Le journal de synchro affiche « timeout ». Les recruteurs attendent les scores pour appeler les candidats.
+
+Pouvez-vous regarder rapidement ?
+
+Karim Benali
+SIRH / IT, Parlina Contact

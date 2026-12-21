@@ -1,0 +1,39 @@
+{
+  "summary": "Call to check readiness for the Japan and UAE launch on January 18th. Japanese reminder and page text and all Arabic translations are still outstanding from Maison Davrel's agency, and the new logo is still with their legal team. Bérénice Lacombe raised that an Italian invitation contained one untranslated English sentence, which a candidate sent to her directly. She asked to review all candidate-facing texts in every language before the Japan go-live. Whether the UAE will use Arabic only or Arabic and English is still unresolved.",
+  "decisions": [
+    "Maison Davrel will aim to deliver all remaining Japanese and Arabic translations by 2026-12-05 so TalentBridge can test before the January 18th launch.",
+    "Bérénice Lacombe will sign off on a full list of candidate-facing texts per language before anything goes live in Japan.",
+    "The question of Arabic only versus Arabic and English for the UAE is postponed to a later discussion."
+  ],
+  "action_items": [
+    {
+      "task": "Fix the Italian invitation (untranslated English sentence) and check the other Italian templates at the same time",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-11-27"
+    },
+    {
+      "task": "Put together a list of all candidate-facing texts per language and send it to Bérénice Lacombe for sign-off",
+      "owner": "Ellie Brennan",
+      "due_date": "2026-12-02"
+    },
+    {
+      "task": "Push the translation agency to deliver the remaining Japanese (reminder and page text) and all Arabic translations",
+      "owner": "Claire Vautrin",
+      "due_date": "2026-12-05"
+    }
+  ],
+  "sentiment": "negative",
+  "risks": [
+    "Translation agency is slow and has had problems with the Arabic right-to-left layout, which threatens the January 18th launch timeline.",
+    "Japanese and Arabic translations are not yet delivered, leaving little time for testing before launch.",
+    "The new logo is still held up in Maison Davrel's legal team with no date.",
+    "A candidate in Italy received an invitation with an untranslated English sentence, which the HR Director sees as a serious quality issue that signals the company does not care.",
+    "The HR Director now requires sign-off on all candidate-facing texts in every language, adding review effort and a possible delay.",
+    "Unresolved question on whether the UAE will use Arabic only or Arabic and English, which could change the scope of work.",
+    "The HR Director was tense and short on time, and Claire noted she is stressed, which raises the pressure on the relationship."
+  ],
+  "client": "Maison Davrel",
+  "call_date": "2026-11-25",
+  "transcript": "davrel_2026-11-25_translations.txt",
+  "followup_email_draft": "Subject: Next steps for the Japan and UAE launch\n\nHi Claire,\n\nThank you for your time today.\n\nHere are the next steps we agreed:\n\n1. Ellie: fix the Italian invitation and check the other Italian templates, by 27 November.\n2. Ellie: send Bérénice the list of all candidate-facing texts per language for sign-off, by 2 December.\n3. Claire: push your agency for the remaining Japanese and all Arabic translations, by 5 December, so we can test before the 18 January launch.\n\nBérénice's sign-off will be needed before anything goes live in Japan. The question of Arabic only versus Arabic and English for the UAE will be picked up in a later discussion.\n\nBest regards,\nEllie Brennan\nCustomer Success Manager, TalentBridge"
+}

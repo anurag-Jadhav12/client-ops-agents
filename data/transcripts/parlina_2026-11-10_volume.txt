@@ -1,0 +1,47 @@
+Call: Parlina Contact – Monthly check-in
+Date: 2026-11-10
+Attendees: Omar Haddad (TalentBridge, Customer Success Manager), Kenji Mori (TalentBridge, Support Engineer), Julien Ferrand (Parlina, Talent Acquisition Manager), Lucía Paredes (Parlina, Recruiter, Valencia)
+
+Omar: Bonjour Julien, hola Lucía! How are you both?
+
+Julien: Busy. Very busy. We hired four hundred agents in October.
+
+Lucía: And Valencia is opening a new floor in January, so more coming.
+
+Omar: That's great growth. Let me share the numbers quickly. Last month you invited three thousand eight hundred candidates, and seventy-one percent completed the test. That's above average for contact centres.
+
+Julien: Okay, good. But the recruiters tell me a lot of candidates call us because the link has expired. Sometimes the same day they receive it.
+
+Kenji: The same day? That's not normal. Links should last five days.
+
+Julien: That's what I thought.
+
+Kenji: Do you have some examples? Candidate emails I can look up?
+
+Julien: I can ask the team. I'll send you maybe twenty by tomorrow.
+
+Kenji: Perfect. Then I'll investigate and come back to you with what's happening by Tuesday the 17th.
+
+Julien: Okay. And the results in our ATS, sometimes they arrive two days later. The recruiters wait and wait.
+
+Kenji: Hmm. They should arrive within fifteen minutes. I'll look at your sync log at the same time.
+
+Omar: Lucía, you wanted to talk about Spanish?
+
+Lucía: Yes! The reminder email. Our Spanish candidates get the reminder in French. The invitation is in Spanish, but the reminder is French. They are confused.
+
+Omar: Ah, the Spanish reminder template was never added. I'll draft a Spanish version and send it to you to check by Friday the 13th.
+
+Lucía: Great. I can review it quickly, like by the 18th.
+
+Omar: Perfect.
+
+Julien: Also, sorry, one more. We will have more volume in December. Is that a problem for the contract?
+
+Omar: Let me check your tier and I'll come back to you on that.
+
+Julien: Okay.
+
+Omar: So to recap: Julien sends twenty examples by tomorrow, Kenji comes back on the expired links by the 17th, I send the Spanish reminder by the 13th, and Lucía reviews it by the 18th.
+
+Julien: Yes. Merci, bye.

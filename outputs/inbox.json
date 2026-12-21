@@ -1,0 +1,272 @@
+{
+  "email_01.txt": {
+    "category": "other",
+    "client": "Maison Davrel",
+    "priority": 3,
+    "reason": "Client informs of a delay sending the new logo; no action needed now.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_02.txt": {
+    "category": "question",
+    "client": "Maison Davrel",
+    "priority": 1,
+    "reason": "First-time question on an expired test link; a candidate is blocked from taking the test.",
+    "risk_flag": false,
+    "faq_used": 1,
+    "reply": "Hello Matteo,\n\nYes, you can send her a new link. Test links are valid for 5 days by default, so a link received 6 days ago has expired. Open the candidate's profile and click \"Resend invitation\". The old link will stop working.\n\nIf she has already started the test, please contact support instead of resending.\n\nAn admin can also change how long links stay valid (1 to 14 days) under Settings > Invitations.\n\nBest regards,\nTalentBridge Support"
+  },
+  "email_03.txt": {
+    "category": "request",
+    "client": "Maison Davrel",
+    "priority": 1,
+    "reason": "Asks us to apply new logo and colours asap, with a preview first.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_04.txt": {
+    "category": "request",
+    "client": "Maison Davrel",
+    "priority": 1,
+    "reason": "Welcome text change request, reported for the second time; client likely frustrated.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_05.txt": {
+    "category": "question",
+    "client": "Maison Davrel",
+    "priority": 2,
+    "reason": "Question on country-specific candidate page designs; FAQ doesn't cover it, so a human must answer.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": "NEEDS A HUMAN"
+  },
+  "email_06.txt": {
+    "category": "bug",
+    "client": "Maison Davrel",
+    "priority": 1,
+    "reason": "Promised Italian invitation fix still missing; client chasing, logo update also outstanding.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_07.txt": {
+    "category": "question",
+    "client": "Maison Davrel",
+    "priority": 2,
+    "reason": "Routine how-to question on adding Italian email templates; no clear frustration or deadline.",
+    "risk_flag": false,
+    "faq_used": 4,
+    "reply": "Hi Matteo,\n\nTo add the Italian version of the reminder email, go to Settings > Communications > Templates, open the reminder template and click \"Add language\".\n\nEach template (invitation, reminder, confirmation) needs its own version in every language you use. If a language version is missing, the candidate receives the English version, so it's worth checking all three templates for Italian.\n\nBest regards,\nTalentBridge Support"
+  },
+  "email_08.txt": {
+    "category": "urgent",
+    "client": "Maison Davrel",
+    "priority": 1,
+    "reason": "Needs confirmation today on 18 January Tokyo launch date, ahead of director briefing tomorrow.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_09.txt": {
+    "category": "question",
+    "client": "Parlina Contact",
+    "priority": 2,
+    "reason": "Question sur la facturation d'un volume plus élevé que d'habitude; première demande, sans urgence.",
+    "risk_flag": false,
+    "faq_used": 10,
+    "reply": "Bonjour Julien,\n\nMerci pour votre message. Votre abonnement annuel est basé sur un palier de volume de candidats. Si vous invitez plus de candidats que ce que votre palier inclut, les candidats supplémentaires sont facturés chaque trimestre, au tarif prévu dans votre contrat. Votre Customer Success Manager peut vous montrer votre utilisation actuelle à tout moment.\n\nBien cordialement,\nL'équipe TalentBridge"
+  },
+  "email_10.txt": {
+    "category": "request",
+    "client": "Parlina Contact",
+    "priority": 1,
+    "reason": "Asks to add Spanish reminder template; candidates dropping out, 'still' hints at repeat issue.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_11.txt": {
+    "category": "urgent",
+    "client": "Parlina Contact",
+    "priority": 1,
+    "reason": "Follow-up on unresolved expired test links; recruiters still affected daily, client chasing an update.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_12.txt": {
+    "category": "urgent",
+    "client": "Parlina Contact",
+    "priority": 1,
+    "reason": "About 200 results missing in ATS since Monday; recruiters are blocked and need scores now.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_13.txt": {
+    "category": "bug",
+    "client": "Parlina Contact",
+    "priority": 1,
+    "reason": "Links expire before opening, repeated 3 times this month; candidates blocked, needs investigation.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_14.txt": {
+    "category": "request",
+    "client": "Parlina Contact",
+    "priority": 1,
+    "reason": "Data request due before Thursday; mentions 2027 supplier review, a possible sign of risk.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_15.txt": {
+    "category": "question",
+    "client": "Parlina Contact",
+    "priority": 2,
+    "reason": "Question sur une API d'invitations, première demande, sans urgence ni frustration.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": "NEEDS A HUMAN"
+  },
+  "email_16.txt": {
+    "category": "question",
+    "client": "Parlina Contact",
+    "priority": 2,
+    "reason": "Question about phone camera support for video tests; FAQ answers it, first report, no frustration.",
+    "risk_flag": false,
+    "faq_used": 2,
+    "reply": "Hi Lucía,\n\nCandidates can use the latest version of any major browser on a computer, tablet or phone. No app or download is needed. Video assessments need a working camera and microphone, and the candidate must allow the browser to use them.\n\nIf the camera doesn't start on a phone, please ask candidates to check the browser's camera permission or switch to a computer.\n\nBest regards,\nTalentBridge Support"
+  },
+  "email_17.txt": {
+    "category": "other",
+    "client": "Quillmont Partners",
+    "priority": 3,
+    "reason": "Status update: client will send wave 2 numbers next week; no action needed.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_18.txt": {
+    "category": "question",
+    "client": "Quillmont Partners",
+    "priority": 2,
+    "reason": "First-time question about candidate retakes; no urgency or frustration expressed.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": "NEEDS A HUMAN"
+  },
+  "email_19.txt": {
+    "category": "question",
+    "client": "Quillmont Partners",
+    "priority": 2,
+    "reason": "First-time question about recruiter training, answered by FAQ; no urgency or frustration.",
+    "risk_flag": false,
+    "faq_used": 9,
+    "reply": "Hi Hannah,\n\nThanks for your message! We offer free live webinars every Wednesday at 10:00 CET, in English and French, and our Help Centre has short videos for every feature, which is a great starting point for recruiters who have never used the platform.\n\nIf you are on a Professional or Enterprise plan, you also get 2 live custom training sessions per year. Extra sessions can be booked as a paid add-on.\n\nBest regards,\nTalentBridge Customer Success"
+  },
+  "email_20.txt": {
+    "category": "request",
+    "client": "Quillmont Partners",
+    "priority": 2,
+    "reason": "Scope change to custom assessment; asks if 12th launch still feasible.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_21.txt": {
+    "category": "bug",
+    "client": "Quillmont Partners",
+    "priority": 1,
+    "reason": "Follow-up on reminder emails landing in spam; wave 2 invites imminent, client chasing.",
+    "risk_flag": true,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_22.txt": {
+    "category": "request",
+    "client": "Quillmont Partners",
+    "priority": 1,
+    "reason": "Content due early Jan, under 3-week rule for 12 Jan launch; needs Implementation Manager.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_23.txt": {
+    "category": "request",
+    "client": "Fernway Stores",
+    "priority": 2,
+    "reason": "Client asks us to update candidate page intro text; no deadline or frustration.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_24.txt": {
+    "category": "other",
+    "client": "Fernway Stores",
+    "priority": 3,
+    "reason": "Positive thank-you note for training; no action or question needed.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  },
+  "email_25.txt": {
+    "category": "question",
+    "client": "Fernway Stores",
+    "priority": 2,
+    "reason": "Routine how-to question about exporting results to Excel; FAQ 8 answers it.",
+    "risk_flag": false,
+    "faq_used": 8,
+    "reply": "Hi Tessa,\n\nThanks for your message! Go to Reports, choose the report you need (for example candidate results), and click Export to download it as CSV or Excel. You can also schedule a weekly export that is emailed to you every Monday, which could be handy for your weekly meeting with the area managers.\n\nBest regards,\nTalentBridge Support"
+  },
+  "email_26.txt": {
+    "category": "question",
+    "client": "Fernway Stores",
+    "priority": 2,
+    "reason": "First-time FAQ question about adding a PO number; needed from January, not urgent today.",
+    "risk_flag": false,
+    "faq_used": 11,
+    "reply": "Hi Ruth,\n\nThanks for your message. An admin can add your PO number under Settings > Billing. The PO number is printed on all future invoices. Invoices are issued on the 1st of each month.\n\nBest regards,\nTalentBridge Customer Success"
+  },
+  "email_27.txt": {
+    "category": "question",
+    "client": "Halvery Pharma",
+    "priority": 2,
+    "reason": "Routine compliance question about data storage and retention, answered by the FAQ.",
+    "risk_flag": false,
+    "faq_used": 13,
+    "reply": "Hello Peter,\n\nThank you for your message. All candidate data is stored in data centres in the European Union. By default, candidate data is deleted 12 months after the candidate's last activity. Admins can change this to between 6 and 36 months under Settings > Data retention. Candidates can also ask for their data to be deleted, and we complete this within 30 days.\n\nKind regards,\nTalentBridge Customer Success"
+  },
+  "email_28.txt": {
+    "category": "question",
+    "client": "Halvery Pharma",
+    "priority": 2,
+    "reason": "First-time compliance question about security certifications; FAQ does not cover it, so needs human.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": "NEEDS A HUMAN"
+  },
+  "email_29.txt": {
+    "category": "question",
+    "client": "Halvery Pharma",
+    "priority": 2,
+    "reason": "First-time question on extra time for a candidate; answered by FAQ 14.",
+    "risk_flag": false,
+    "faq_used": 14,
+    "reply": "Hi Ingrid,\n\nYes, you can. A recruiter can give an individual candidate 25% or 50% extra time from the candidate's profile, before the candidate starts the test.\n\nBest regards,\nTalentBridge Customer Success"
+  },
+  "email_30.txt": {
+    "category": "other",
+    "client": "Halvery Pharma",
+    "priority": 3,
+    "reason": "Thank-you and holiday greeting; no action needed, IT questions coming in January.",
+    "risk_flag": false,
+    "faq_used": null,
+    "reply": null
+  }
+}

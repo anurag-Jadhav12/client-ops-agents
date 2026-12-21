@@ -1,0 +1,10 @@
+From: Matteo Gallo <matteo.gallo@maisondavrel.example>
+To: support@talentbridge.example
+Date: 2026-12-15
+Subject: italian templates
+
+Hi,
+
+how can I add the italian version of the reminder email myself? I want to check them all so this doesnt happen again.
+
+Matteo

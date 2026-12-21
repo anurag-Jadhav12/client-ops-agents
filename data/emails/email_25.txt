@@ -1,0 +1,11 @@
+From: Tessa Monk <tessa.monk@fernway.example>
+To: support@talentbridge.example
+Date: 2026-11-20
+Subject: how do i export results
+
+Hi,
+
+how do I export the test results for my stores into excel? I need it for my weekly meeting with the area managers.
+
+Thanks
+Tessa

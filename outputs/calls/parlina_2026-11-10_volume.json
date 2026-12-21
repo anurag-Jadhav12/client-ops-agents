@@ -1,0 +1,51 @@
+{
+  "summary": "Monthly check-in with Parlina, who hired 400 agents in October and expect more growth with a new Valencia floor in January. Last month 3,800 candidates were invited and 71% completed the test, above the contact-centre average. Julien reported two problems: test links expiring the same day they are sent, and results reaching the ATS up to two days late. Lucía reported that Spanish-speaking candidates receive the reminder email in French. Julien also asked whether higher December volume is a problem under their contract, and Omar will check their tier.",
+  "decisions": [
+    "Omar will draft a Spanish version of the reminder email template, which was never created, for Lucía to review.",
+    "Kenji will investigate the expired links using candidate examples supplied by Parlina, and will check the ATS sync log at the same time."
+  ],
+  "action_items": [
+    {
+      "task": "Send Kenji about twenty examples of candidate emails affected by expired links",
+      "owner": "Julien Ferrand",
+      "due_date": "2026-11-11"
+    },
+    {
+      "task": "Investigate the expired test links and report back to Julien with findings",
+      "owner": "Kenji Mori",
+      "due_date": "2026-11-17"
+    },
+    {
+      "task": "Check Parlina's ATS sync log to find out why results sometimes arrive two days late instead of within fifteen minutes",
+      "owner": "Kenji Mori",
+      "due_date": null
+    },
+    {
+      "task": "Draft a Spanish version of the reminder email and send it to Lucía for review",
+      "owner": "Omar Haddad",
+      "due_date": "2026-11-13"
+    },
+    {
+      "task": "Review the Spanish reminder email draft",
+      "owner": "Lucía Paredes",
+      "due_date": "2026-11-18"
+    },
+    {
+      "task": "Check Parlina's contract tier to see whether the higher December volume is a problem, and report back to Julien",
+      "owner": "Omar Haddad",
+      "due_date": null
+    }
+  ],
+  "sentiment": "neutral",
+  "risks": [
+    "Candidate links expire the same day they are sent, even though they should last five days. Candidates are calling Parlina's recruiters about it.",
+    "Results reach the ATS up to two days late instead of within fifteen minutes, so recruiters are left waiting.",
+    "Spanish-speaking candidates receive reminders in French, which confuses them. The template gap is TalentBridge's fault.",
+    "Higher December volume may exceed Parlina's contract tier, and the answer is still unknown.",
+    "Parlina is growing fast (400 hires in October, a new Valencia floor in January), so the unresolved technical issues will affect more candidates."
+  ],
+  "client": "Parlina Contact",
+  "call_date": "2026-11-10",
+  "transcript": "parlina_2026-11-10_volume.txt",
+  "followup_email_draft": "Subject: Parlina check-in: agreed next steps\n\nHi Julien,\n\nThank you for your time today.\n\nHere is what we agreed:\n\n- Julien: send Kenji about twenty examples of candidates affected by expired links, by Nov 11.\n- Omar: send Lucía a draft Spanish reminder email, by Nov 13.\n- Kenji: investigate the expired links and report back to you, by Nov 17.\n- Lucía: review the Spanish draft, by Nov 18.\n- Kenji: check your ATS sync log to find out why results arrive late (no date agreed yet).\n- Omar: check your contract tier against higher December volume and report back to you (no date agreed yet).\n\nBest regards,\nOmar Haddad\nCustomer Success Manager, TalentBridge"
+}

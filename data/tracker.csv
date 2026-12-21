@@ -1,0 +1,20 @@
+client,task,owner,due_date,status
+Maison Davrel,Configure candidate page branding (FR/IT/EN),Tomás Reyes,2026-09-25,done
+Maison Davrel,Translate assessment instructions into Japanese,Claire Vautrin,2026-12-01,open
+Maison Davrel,Approve Arabic candidate email templates,Bérénice Lacombe,2026-12-10,open
+Maison Davrel,Recruiter training for Tokyo team,Ellie Brennan,2027-01-11,open
+Parlina Contact,Configure ATS integration,Kenji Mori,2026-08-20,done
+Parlina Contact,Review Spanish candidate page translation,Lucía Paredes,2026-11-30,open
+Parlina Contact,Q4 business review,Omar Haddad,2026-12-15,open
+Parlina Contact,Increase test link validity to 7 days,Kenji Mori,2026-12-16,open
+Quillmont Partners,Wave 1 launch,Sara Lindqvist,2026-10-15,done
+Quillmont Partners,Send case study content for wave 2,Owen Pryce,2026-12-19,open
+Quillmont Partners,Configure wave 2 candidate invitations,Sara Lindqvist,2027-01-05,open
+Quillmont Partners,Wave 2 recruiter training,Sara Lindqvist,2027-01-07,open
+Fernway Stores,Holiday hiring campaign setup,Omar Haddad,2026-10-15,done
+Fernway Stores,Review mobile test length,Ruth Calder,2026-12-18,open
+Fernway Stores,Send renewal proposal,Omar Haddad,2027-01-20,open
+Halvery Pharma,Go-live for clinical roles,Tomás Reyes,2026-11-02,done
+Halvery Pharma,Sign data processing annex,Peter Vance,2026-11-15,done
+Halvery Pharma,Handover from implementation to customer success,Tomás Reyes,2026-12-04,done
+Halvery Pharma,Set up IT roles assessment,Tomás Reyes,2027-02-01,open

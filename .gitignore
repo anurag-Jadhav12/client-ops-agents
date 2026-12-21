@@ -1,0 +1,14 @@
+# Secret API key: never commit this file
+.env
+
+# Python clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Mac clutter
+.DS_Store
+
+# Local Claude Code settings
+.claude/

@@ -1,0 +1,11 @@
+From: Ruth Calder <ruth.calder@fernway.example>
+To: support@talentbridge.example
+Date: 2026-12-09
+Subject: PO number on invoices
+
+Hi,
+
+Our finance team needs our PO number on all invoices from January. Where do we add it?
+
+Thanks,
+Ruth
